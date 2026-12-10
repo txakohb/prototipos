@@ -1,0 +1,10 @@
+:HL["/prototipos/fn-checkout/poc/dedicatoria-aviso-opt/_next/static/chunks/012~p-~p1usnx.css","style"]
+:HL["/prototipos/fn-checkout/poc/dedicatoria-aviso-opt/_next/static/media/83afe278b6a6bb3c-s.p.0ppem4h4u4.as.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/prototipos/fn-checkout/poc/dedicatoria-aviso-opt/figma/logo-floristeria-word.svg","image"]
+:HL["/prototipos/fn-checkout/poc/dedicatoria-aviso-opt/figma/logo-n.svg","image"]
+:HL["/prototipos/fn-checkout/poc/dedicatoria-aviso-opt/figma/logo-rose.svg","image"]
+:HL["/prototipos/fn-checkout/poc/dedicatoria-aviso-opt/figma/logo-stem.svg","image"]
+:HL["/prototipos/fn-checkout/poc/dedicatoria-aviso-opt/figma/logo-leaf.svg","image"]
+:HL["/prototipos/fn-checkout/poc/dedicatoria-aviso-opt/figma/logo-floristeria.svg","image"]
+:HL["/prototipos/fn-checkout/poc/dedicatoria-aviso-opt/figma/google-g.svg","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"COoYoEBIpTCfKl3zzy-0Y"}
