@@ -1,0 +1,10 @@
+:HL["/prototipos/fn-checkout/poc/contacto-whatsapp/_next/static/chunks/0qoerrgz0f_wb.css","style"]
+:HL["/prototipos/fn-checkout/poc/contacto-whatsapp/_next/static/media/83afe278b6a6bb3c-s.p.0ppem4h4u4.as.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/prototipos/fn-checkout/poc/contacto-whatsapp/figma/logo-floristeria-word.svg","image"]
+:HL["/prototipos/fn-checkout/poc/contacto-whatsapp/figma/logo-n.svg","image"]
+:HL["/prototipos/fn-checkout/poc/contacto-whatsapp/figma/logo-rose.svg","image"]
+:HL["/prototipos/fn-checkout/poc/contacto-whatsapp/figma/logo-stem.svg","image"]
+:HL["/prototipos/fn-checkout/poc/contacto-whatsapp/figma/logo-leaf.svg","image"]
+:HL["/prototipos/fn-checkout/poc/contacto-whatsapp/figma/logo-floristeria.svg","image"]
+:HL["/prototipos/fn-checkout/poc/contacto-whatsapp/figma/google-g.svg","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"NtGkQ9H1TQC2qiK5npG0Q"}
